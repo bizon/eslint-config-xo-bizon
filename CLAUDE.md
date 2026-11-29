@@ -35,7 +35,7 @@ pnpm test      # fixture tests (Jest)
 
 ## Code patterns
 
-- **Node version**: 24 (see `.node-version`)
+- **Node version**: 26 (see `.node-version`)
 - **Package runner**: use `pnpx` instead of `npx`
 - **Build**: tsdown, ESM output with type declarations
 - **Rule tests**: every rule that `src/index.ts` sets has a fixture test
